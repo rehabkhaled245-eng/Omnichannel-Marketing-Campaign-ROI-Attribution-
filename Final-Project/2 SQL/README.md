@@ -108,8 +108,3 @@ Executed SQL queries to explore campaign data and calculate basic statistics.
 
 The SQL component involved creating a relational database with six connected tables, performing data quality checks, identifying missing values and duplicate identifiers, detecting invalid values and dates, applying selected data cleaning operations, and writing SQL queries to explore campaign data and analyze budget statistics.
 
----
-
-**👩‍💻 Eman Negm Shams**
-
-*Data Analyst | SQL | Power BI | Excel | Python*
