@@ -91,3 +91,57 @@ The remaining Python tasks include:
 - Analyzing customer journeys and multi-touch attribution.
 - Extracting business insights and recommendations.
 - Exporting the prepared datasets for SQL and Power BI integration.
+**---------------------------------------------------------------------------------------**
+part#2
+I was focusing on evaluating marketing campaign performance, analyzing customer journeys, and extracting actionable insights.
+Tools & Technologies
+- Python
+- Pandas & NumPy
+- Matplotlib & Seaborn
+- Google Colab
+
+Dataset Overview
+The analysis covered six interconnected tables:
+- Channels
+- Campaigns
+- Ad_Groups
+- Daily_Performance
+- Conversions
+- Touchpoints
+
+Work Performed
+1. Exploratory Data Analysis (EDA)
+- Loaded and explored the six dataset tables.
+- Reviewed data structures, dimensions, and sample records.
+- Assessed data quality by identifying missing values and duplicate records.
+
+2. Campaign Performance Analysis
+- Aggregated campaign-level performance metrics.
+- Calculated key marketing KPIs:
+  - CTR (Click-Through Rate)
+  - CPC (Cost Per Click)
+  - CPA (Cost Per Acquisition)
+  - ROAS (Return on Ad Spend)
+  - ROI (Return on Investment)
+- Identified the top 10 and bottom 10 campaigns based on ROAS.
+
+3. Channel Performance Analysis
+- Compared marketing channels based on spending, clicks, conversions, and conversion value.
+- Evaluated channel effectiveness using CTR, CPC, CPA, and ROAS.
+
+4. Monthly Performance Analysis
+- Analyzed monthly marketing performance.
+- Tracked spending, impressions, clicks, conversions, and ROAS over time.
+
+5. Customer Journey & Attribution Analysis
+- Validated recorded touchpoints against actual customer journey records.
+- Compared First-Touch and Last-Touch attribution models.
+- Analyzed conversion and revenue differences across marketing channels.
+- Evaluated touchpoint types and their contribution to customer journeys.
+
+6. Data Export
+- Exported all six tables into CSV files.
+- Prepared the data for the next stages of the project using SQL Server and Power BI.
+
+Project Outcome
+Completed the Python analysis phase, identified campaign and channel performance patterns, evaluated customer attribution, and prepared six CSV files for further processing and visualization.
