@@ -1,12 +1,12 @@
-# AdPulse_BI – SQL Database & Data Preparation
+AdPulse_BI – SQL Database & Data Preparation
 
-##  Project Overview
+Project Overview
 
 As part of the AdPulse_BI advertising campaign performance analysis project, I worked on the SQL component using Microsoft SQL Server.
 
 My work included creating the database structure, designing relational tables, assessing data quality, identifying data issues, performing data cleaning operations, and writing basic SQL queries to analyze campaign budgets and information.
 
-## 1. Database Creation & Design
+1. Database Creation & Design
 
 - Created a database named `AdPulse_BI`.
 - Designed and created six relational tables.
@@ -14,7 +14,7 @@ My work included creating the database structure, designing relational tables, a
 - Established Primary Keys to uniquely identify records.
 - Created Foreign Key relationships to connect related tables.
 
-### Database Tables
+Database Tables
 
 | Table Name | Description |
 |---|---|
