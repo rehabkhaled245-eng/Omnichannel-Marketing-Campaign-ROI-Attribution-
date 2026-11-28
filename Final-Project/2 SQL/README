@@ -3,7 +3,7 @@
 
 ---
 
-## 📌 PROJECT OVERVIEW
+## PROJECT OVERVIEW
 
 As part of the **AdPulse_BI – Advertising Campaign Performance Analysis** project, I worked on the SQL component using Microsoft SQL Server.
 
@@ -11,7 +11,7 @@ My contribution focused on database creation, relational database design, data q
 
 ---
 
-## 🗄️ 1. DATABASE CREATION & DESIGN
+##1. DATABASE CREATION & DESIGN
 
 - Created a database named `AdPulse_BI`.
 - Designed and created **6 relational tables**.
@@ -32,7 +32,7 @@ My contribution focused on database creation, relational database design, data q
 
 ---
 
-## 🔍 2. DATA QUALITY ASSESSMENT
+## 2. DATA QUALITY ASSESSMENT
 
 Performed SQL queries to identify potential data quality issues.
 
@@ -68,7 +68,7 @@ Checked negative values in:
 
 ---
 
-## 🧹 3. DATA CLEANING
+## 3. DATA CLEANING
 
 Applied SQL updates to handle identified data issues:
 
@@ -78,7 +78,7 @@ Applied SQL updates to handle identified data issues:
 
 ---
 
-## 📊 4. SQL QUERIES & BASIC ANALYSIS
+## 4. SQL QUERIES & BASIC ANALYSIS
 
 Executed SQL queries to explore campaign data and calculate basic statistics.
 
@@ -93,7 +93,7 @@ Executed SQL queries to explore campaign data and calculate basic statistics.
 
 ---
 
-## 🛠️ TOOLS & TECHNOLOGIES
+## TOOLS & TECHNOLOGIES
 
 - Microsoft SQL Server
 - SQL Server Management Studio (SSMS)
@@ -107,9 +107,3 @@ Executed SQL queries to explore campaign data and calculate basic statistics.
 ##PROJECT SUMMARY
 
 The SQL component involved creating a relational database with six connected tables, performing data quality checks, identifying missing values and duplicate identifiers, detecting invalid values and dates, applying selected data cleaning operations, and writing SQL queries to explore campaign data and analyze budget statistics.
-
----
-
-**👩‍💻 Eman Negm Shams**
-
-*Data Analyst | SQL | Power BI | Excel | Python*
