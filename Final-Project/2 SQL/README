@@ -25,25 +25,25 @@ Database Tables
 | Conversions | Stores customer conversion and revenue information. |
 | Touchpoints | Tracks customer interactions across advertising channels. |
 
-## 2. Data Quality Assessment
+2. Data Quality Assessment
 
 Performed SQL queries to examine data quality and identify potential issues.
 
-### A. Record Count
+A. Record Count
 - Used `COUNT(*)` to calculate the total number of records in each table.
 - Checked the data volume across the database tables.
 
-### B. Missing Values Analysis
+B. Missing Values Analysis
 - Checked different columns across all six tables.
 - Used `CASE WHEN` and `IS NULL` to count missing values.
 - Identified columns that required further investigation.
 
-### C. Duplicate Records Detection
+C. Duplicate Records Detection
 - Checked primary key columns across the tables.
 - Used `GROUP BY` to group records by their identifiers.
 - Applied `HAVING COUNT(*) > 1` to identify duplicate identifiers.
 
-### D. Negative Values Detection
+D. Negative Values Detection
 
 Checked for negative values in the following columns:
 
@@ -57,11 +57,11 @@ Checked for negative values in the following columns:
 
 This helped identify potentially invalid financial and performance values.
 
-### E. Date Validation
+E. Date Validation
 - Checked campaigns where the end date was earlier than the start date.
 - Identified invalid placeholder dates such as `1900-01-01`.
 
-## 3. Data Cleaning
+3. Data Cleaning
 
 Applied SQL updates to handle some identified data issues:
 
@@ -69,7 +69,7 @@ Applied SQL updates to handle some identified data issues:
 - Replaced invalid placeholder dates (`1900-01-01`) with `NULL` in campaign start and end date columns.
 - Rechecked negative Spend values after applying the updates.
 
-## 4. Basic SQL Queries & Analysis
+4. Basic SQL Queries & Analysis
 
 Executed SQL queries to explore campaign data and calculate basic statistics.
 
@@ -82,7 +82,7 @@ Executed SQL queries to explore campaign data and calculate basic statistics.
 - Calculated average campaign budget using `AVG()`.
 - Identified minimum and maximum campaign budgets using `MIN()` and `MAX()`.
 
-## Tools & Technologies
+Tools & Technologies
 
 - Microsoft SQL Server
 - SQL Server Management Studio (SSMS)
@@ -90,6 +90,6 @@ Executed SQL queries to explore campaign data and calculate basic statistics.
 - Relational Database Design
 - Data Cleaning
 
-## Summary
+Summary
 
 The SQL component involved building a relational database with six connected tables, performing data quality checks, identifying missing values and duplicate identifiers, detecting invalid values and dates, applying selected data cleaning operations, and writing SQL queries to explore campaign data and analyze budget statistics.
