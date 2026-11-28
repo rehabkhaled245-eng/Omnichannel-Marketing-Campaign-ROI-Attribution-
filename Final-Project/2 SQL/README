@@ -1,1 +1,95 @@
+# AdPulse_BI – SQL Database & Data Preparation
 
+##  Project Overview
+
+As part of the AdPulse_BI advertising campaign performance analysis project, I worked on the SQL component using Microsoft SQL Server.
+
+My work included creating the database structure, designing relational tables, assessing data quality, identifying data issues, performing data cleaning operations, and writing basic SQL queries to analyze campaign budgets and information.
+
+## 1. Database Creation & Design
+
+- Created a database named `AdPulse_BI`.
+- Designed and created six relational tables.
+- Defined appropriate data types for columns using `INT`, `VARCHAR`, `DATE`, and `DECIMAL`.
+- Established Primary Keys to uniquely identify records.
+- Created Foreign Key relationships to connect related tables.
+
+### Database Tables
+
+| Table Name | Description |
+|---|---|
+| Channels | Stores advertising channel and platform information. |
+| Campaigns | Contains campaign details, objectives, budgets, and dates. |
+| Ad_Groups | Stores advertising group and audience targeting information. |
+| Daily_Performance | Contains daily campaign performance metrics such as spend, impressions, clicks, and conversions. |
+| Conversions | Stores customer conversion and revenue information. |
+| Touchpoints | Tracks customer interactions across advertising channels. |
+
+## 2. Data Quality Assessment
+
+Performed SQL queries to examine data quality and identify potential issues.
+
+### A. Record Count
+- Used `COUNT(*)` to calculate the total number of records in each table.
+- Checked the data volume across the database tables.
+
+### B. Missing Values Analysis
+- Checked different columns across all six tables.
+- Used `CASE WHEN` and `IS NULL` to count missing values.
+- Identified columns that required further investigation.
+
+### C. Duplicate Records Detection
+- Checked primary key columns across the tables.
+- Used `GROUP BY` to group records by their identifiers.
+- Applied `HAVING COUNT(*) > 1` to identify duplicate identifiers.
+
+### D. Negative Values Detection
+
+Checked for negative values in the following columns:
+
+- Spend
+- Impressions
+- Clicks
+- Conversions
+- Conversion_Value
+- Planned_Budget
+- Revenue
+
+This helped identify potentially invalid financial and performance values.
+
+### E. Date Validation
+- Checked campaigns where the end date was earlier than the start date.
+- Identified invalid placeholder dates such as `1900-01-01`.
+
+## 3. Data Cleaning
+
+Applied SQL updates to handle some identified data issues:
+
+- Used `ABS()` to convert negative values in the `Spend` column into positive values.
+- Replaced invalid placeholder dates (`1900-01-01`) with `NULL` in campaign start and end date columns.
+- Rechecked negative Spend values after applying the updates.
+
+## 4. Basic SQL Queries & Analysis
+
+Executed SQL queries to explore campaign data and calculate basic statistics.
+
+- Retrieved campaign records using `SELECT`.
+- Filtered campaigns with a planned budget greater than zero using `WHERE`.
+- Sorted campaigns by planned budget in descending order using `ORDER BY`.
+- Retrieved unique campaign statuses using `DISTINCT`.
+- Calculated the total number of campaigns using `COUNT()`.
+- Calculated total planned budget using `SUM()`.
+- Calculated average campaign budget using `AVG()`.
+- Identified minimum and maximum campaign budgets using `MIN()` and `MAX()`.
+
+## Tools & Technologies
+
+- Microsoft SQL Server
+- SQL Server Management Studio (SSMS)
+- SQL
+- Relational Database Design
+- Data Cleaning
+
+## Summary
+
+The SQL component involved building a relational database with six connected tables, performing data quality checks, identifying missing values and duplicate identifiers, detecting invalid values and dates, applying selected data cleaning operations, and writing SQL queries to explore campaign data and analyze budget statistics.
