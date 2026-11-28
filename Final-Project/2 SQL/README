@@ -1,110 +1,61 @@
-## AdPulse_BI
+# AdPulse_BI – SQL Database & Data Preparation
 
-## SQL Database & Data Preparation
+## Project Overview
+As part of the **AdPulse_BI – Advertising Campaign Performance Analysis** project, I worked on the SQL component using **Microsoft SQL Server**. 
 
----
-
-## PROJECT OVERVIEW
-
-As part of the **AdPulse_BI – Advertising Campaign Performance Analysis** project, I worked on the SQL component using Microsoft SQL Server.
-
-My contribution focused on database creation, relational database design, data quality assessment, data cleaning, and basic SQL analysis.
+My contribution focused on relational database design, database creation, data quality assessment, data cleaning, and exploratory SQL analysis.
 
 ---
 
-##1. DATABASE CREATION & DESIGN
+## 1. Database Creation & Design
+- Created a relational database named `AdPulse_BI`.
+- Designed and implemented **6 connected tables** with appropriate data types.
+- Established **Primary Keys (PK)** and **Foreign Keys (FK)** to enforce referential integrity.
 
-- Created a database named `AdPulse_BI`.
-- Designed and created **6 relational tables**.
-- Defined appropriate data types for each column.
-- Established Primary Keys and Foreign Keys.
-- Created relationships between the database tables.
-
-### DATABASE TABLES
-
+### Database Schema
 | Table Name | Description |
-|:---|:---|
-| Channels | Advertising channels and platforms |
-| Campaigns | Campaign details, objectives, budgets, and dates |
-| Ad_Groups | Advertising groups and audience targeting |
-| Daily_Performance | Daily campaign performance metrics |
-| Conversions | Customer conversions and revenue |
-| Touchpoints | Customer interactions across advertising channels |
+| :--- | :--- |
+| `Channels` | Advertising channels and platforms (Google Ads, Facebook, TikTok, etc.) |
+| `Campaigns` | Campaign details, objectives, planned budgets, and start/end dates |
+| `Ad_Groups` | Advertising groups and audience targeting parameters |
+| `Daily_Performance` | Daily campaign performance metrics (impressions, clicks, spend) |
+| `Conversions` | Customer conversions and generated revenue |
+| `Touchpoints` | Customer interactions across advertising channels |
 
 ---
 
-## 2. DATA QUALITY ASSESSMENT
-
-Performed SQL queries to identify potential data quality issues.
-
-### A. RECORD COUNT
-- Used `COUNT(*)` to calculate the total number of records in each table.
-- Reviewed the data volume across all tables.
-
-### B. MISSING VALUES ANALYSIS
-- Checked columns across all six tables.
-- Used `CASE WHEN` and `IS NULL` to count missing values.
-- Identified columns requiring further investigation.
-
-### C. DUPLICATE RECORDS DETECTION
-- Checked identifier columns across the tables.
-- Used `GROUP BY` to group records.
-- Applied `HAVING COUNT(*) > 1` to detect duplicate identifiers.
-
-### D. NEGATIVE VALUES DETECTION
-
-Checked negative values in:
-
-- Spend
-- Impressions
-- Clicks
-- Conversions
-- Conversion_Value
-- Planned_Budget
-- Revenue
-
-### E. DATE VALIDATION
-- Checked campaigns where the end date was earlier than the start date.
-- Identified invalid placeholder dates such as `1900-01-01`.
+## 2. Data Quality Assessment
+Executed diagnostic SQL queries across all six tables to identify anomalies before analysis:
+- **Record Count:** Used `COUNT(*)` to verify data volume across all tables.
+- **Missing Values Analysis:** Used `CASE WHEN` and `IS NULL` to count missing values per column.
+- **Duplicate Records Detection:** Grouped identifier columns using `GROUP BY` and filtered with `HAVING COUNT(*) > 1`.
+- **Negative Values Detection:** Audited financial and metric columns (`Spend`, `Impressions`, `Clicks`, `Conversions`, `Conversion_Value`, `Planned_Budget`, `Revenue`) for invalid negative entries.
+- **Date Validation:** Flagged logical inconsistencies where `End_Date < Start_Date` and identified placeholder dates (`1900-01-01`).
 
 ---
 
-## 3. DATA CLEANING
-
-Applied SQL updates to handle identified data issues:
-
-- Used `ABS()` to convert negative values in the `Spend` column into positive values.
+## 3. Data Cleaning
+Applied SQL `UPDATE` operations to resolve detected anomalies:
+- Standardized negative entries in the `Spend` column using `ABS()`.
 - Replaced invalid placeholder dates (`1900-01-01`) with `NULL`.
-- Rechecked negative Spend values after applying updates.
+- Re-ran validation queries post-cleaning to confirm zero remaining negative `Spend` values.
 
 ---
 
-## 4. SQL QUERIES & BASIC ANALYSIS
-
-Executed SQL queries to explore campaign data and calculate basic statistics.
-
-- Retrieved campaign records using `SELECT`.
-- Filtered campaigns using `WHERE`.
-- Sorted campaigns by planned budget using `ORDER BY`.
-- Retrieved unique campaign statuses using `DISTINCT`.
-- Calculated total campaigns using `COUNT()`.
-- Calculated total planned budget using `SUM()`.
-- Calculated average budget using `AVG()`.
-- Identified minimum and maximum budgets using `MIN()` and `MAX()`.
+## 4. SQL Queries & Exploratory Analysis
+Wrote analytical queries to explore campaign performance and budget distribution:
+- Filtered and sorted campaign records using `SELECT`, `WHERE`, and `ORDER BY`.
+- Extracted unique campaign statuses using `DISTINCT`.
+- Computed aggregate budget metrics (`COUNT()`, `SUM()`, `AVG()`, `MIN()`, `MAX()`) on `Planned_Budget`.
 
 ---
 
-## TOOLS & TECHNOLOGIES
-
-- Microsoft SQL Server
-- SQL Server Management Studio (SSMS)
-- SQL
-- Relational Database Design
-- Data Quality Assessment
-- Data Cleaning
+## Tools & Technologies
+- **Database Engine:** Microsoft SQL Server
+- **Environment:** SQL Server Management Studio (SSMS)
+- **Core Skills:** T-SQL, Relational Database Modeling, Data Quality Auditing, Data Cleaning
 
 ---
 
-##PROJECT SUMMARY
-
-The SQL component involved creating a relational database with six connected tables, performing data quality checks, identifying missing values and duplicate identifiers, detecting invalid values and dates, applying selected data cleaning operations, and writing SQL queries to explore campaign data and analyze budget statistics.
+## Summary
+The SQL component established a clean, normalized 6-table relational foundation for **AdPulse_BI**, ensuring data integrity through systematic quality checks, targeted cleaning updates, and baseline budget aggregations ready for Python preprocessing and Power BI visualization.
