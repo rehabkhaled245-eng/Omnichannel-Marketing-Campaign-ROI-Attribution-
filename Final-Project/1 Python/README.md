@@ -91,7 +91,7 @@ The remaining Python tasks include:
 - Analyzing customer journeys and multi-touch attribution.
 - Extracting business insights and recommendations.
 - Exporting the prepared datasets for SQL and Power BI integration.
-**---------------------------------------------------------------------------------------**
+
 part#2
 I was focusing on evaluating marketing campaign performance, analyzing customer journeys, and extracting actionable insights.
 Tools & Technologies
